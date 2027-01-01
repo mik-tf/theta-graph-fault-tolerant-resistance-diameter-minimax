@@ -35,7 +35,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 05C50 (primary), 05C40, 90C25 (secondary).
 
-*Version 1.0, 2027-01-01. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2027-01-01. DOI: [10.5281/zenodo.25877128](https://doi.org/10.5281/zenodo.25877128). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -328,7 +328,7 @@ The missing edge supplies both terminals for a sharp average. Once the long-path
 
 # Code and data {#sec.code}
 
-The accompanying repository contains the Lean library, exact certifier, matrix checks, figures and archived outputs. The code and data are archived at https://github.com/mik-tf/theta-graph-fault-tolerant-resistance-diameter-minimax; the archived DOI is added in version 1.0.1.
+The accompanying repository contains the Lean library, exact certifier, matrix checks, figures and archived outputs. The code and data are archived at https://github.com/mik-tf/theta-graph-fault-tolerant-resistance-diameter-minimax (DOI: 10.5281/zenodo.25877128).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

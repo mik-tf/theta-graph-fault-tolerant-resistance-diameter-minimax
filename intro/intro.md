@@ -30,7 +30,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** resistance, conductance, network design.
 
-*Version 1.0, 2027-01-01. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2027-01-01. DOI: [10.5281/zenodo.25877128](https://doi.org/10.5281/zenodo.25877128). Preprint. CC BY 4.0.*
 
 # Look at the ends of the break {#sec.break}
 

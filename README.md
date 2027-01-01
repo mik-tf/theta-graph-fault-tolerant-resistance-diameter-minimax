@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2027-01-01. Preprint.
+Version 1.0.1, 2027-01-01. Preprint.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25877128.svg)](https://doi.org/10.5281/zenodo.25877128)
 
 An adversary deletes one edge and then chooses two vertices. For paths of lengths L, m, m with L at least 2m-1, the optimal resistance cap is (sqrt(L(L-1))+m) squared. For L >= 2m the optimal fraction of the short-path budget on either path ranges from (m-1)/(2m-1) to m/(2m-1). At L = 2m-1 the smaller root of the short-tip quadratic and its reflection delimit a narrower interval. The same lower bound is strict for m through 2m-2.
 
