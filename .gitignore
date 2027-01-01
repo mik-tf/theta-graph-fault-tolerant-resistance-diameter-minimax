@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.lake/
+build/
+*.aux
+*.log
+
+# The local gate receipt is tied to HEAD and goes stale on commit.
+/releases/part-a-pass.json

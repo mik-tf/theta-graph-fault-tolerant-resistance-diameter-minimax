@@ -1,0 +1,86 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "d0f491839de9ee64f599e1382df80a3d27c3c155d65ed1bd51f026e8e0a9d6e3",
+  "lines": 85,
+  "theorems": [
+    "ThetaFaultMinimax.series_bound",
+    "ThetaFaultMinimax.positive",
+    "ThetaFaultMinimax.parallel_bound",
+    "ThetaFaultMinimax.average",
+    "ThetaFaultMinimax.cycle_bound",
+    "ThetaFaultMinimax.lower",
+    "ThetaFaultMinimax.gap",
+    "ThetaFaultMinimax.strict_short",
+    "ThetaFaultMinimax.upper_cut",
+    "ThetaFaultMinimax.cutoff",
+    "ThetaFaultMinimax.attainment",
+    "ThetaFaultMinimax.minimax"
+  ],
+  "modules": [
+    "ThetaFaultMinimax"
+  ],
+  "axioms": {
+    "ThetaFaultMinimax.series_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaFaultMinimax.positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaFaultMinimax.parallel_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaFaultMinimax.average": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaFaultMinimax.cycle_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaFaultMinimax.lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaFaultMinimax.gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaFaultMinimax.strict_short": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaFaultMinimax.upper_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaFaultMinimax.cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaFaultMinimax.attainment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaFaultMinimax.minimax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

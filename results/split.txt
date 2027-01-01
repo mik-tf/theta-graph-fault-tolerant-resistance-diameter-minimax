@@ -1,0 +1,3 @@
+PASS Theta(3,2,2) split 2/5 and 3/5: pole eccentricity 2, both short cuts slack
+PASS 528 graphs m=2..25 L=2m..max(45,2m+11): [(m-1)/(2m-1),m/(2m-1)], both endpoints, strict short bounds, outside excluded by last interior vertex
+PASS m=2..25 L=2m-1: arc gap below one, b((m-1)/(2m-1)) > D > b(1/2)

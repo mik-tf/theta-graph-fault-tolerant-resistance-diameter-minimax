@@ -1,0 +1,3 @@
+PASS -O0 == -O2 == -fsanitize=undefined,address, FMA=0
+1e43568b49c3bc24543f63983e332a926dc01e48fe62e1f2a3d4e8513b196489  code/certify_theta_fault.c
+94b38de7a3e2fb1ce6a54acd9b7774d6d4464cc51ac1654b73c857200057cfb5  build/O2.txt

@@ -1,0 +1,52 @@
+ 01:24:20 up 15:12,  2 users,  load average: 0.91, 0.79, 0.43
+               total        used        free      shared  buff/cache   available
+Mem:             251           3         101           0         148         248
+Swap:              7           0           7
+2026-12-31T01:24:20Z
+⚠ [18250/18260] Replayed ThetaFaultMinimax.Model
+warning: ThetaFaultMinimax/Model.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18260] Ran ThetaFaultMinimax.Model:irArts
+warning: ThetaFaultMinimax/Model.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18260 jobs).
+peak_kb=993768
+'ThetaFaultMinimax.series_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFaultMinimax.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFaultMinimax.parallel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFaultMinimax.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFaultMinimax.cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFaultMinimax.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFaultMinimax.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFaultMinimax.strict_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFaultMinimax.upper_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFaultMinimax.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFaultMinimax.attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaFaultMinimax.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_kb=6906448
+leanchecker ThetaFaultMinimax.Model
+replaying ThetaFaultMinimax.Model
+peak_kb=6443704
+PASS
+leanchecker ThetaFaultMinimax.Lower
+replaying ThetaFaultMinimax.Lower
+peak_kb=6449004
+PASS
+leanchecker ThetaFaultMinimax.Upper
+replaying ThetaFaultMinimax.Upper
+peak_kb=6444448
+PASS
+leanchecker ThetaFaultMinimax.Main
+replaying ThetaFaultMinimax.Main
+peak_kb=6444396
+PASS
+2026-12-31T01:25:34Z
+
+lean-challenge-check: PASS (12 theorem signatures and axiom sets)
+Challenge SHA-256 d0f491839de9ee64f599e1382df80a3d27c3c155d65ed1bd51f026e8e0a9d6e3
+
+Additional aggregate import check, 2026-12-31T01:33:59Z
+The prefix CLI invocation exited 139. Each proof module passed separately above.
+For the import-only root the LeanChecker entry point was run directly.
+lake env lean --stdin
+import LeanChecker
+#eval replayFromImports `ThetaFaultMinimax
+PASS (exit 0)

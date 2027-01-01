@@ -1,0 +1,4 @@
+Adversarial boundary-hypothesis scan for Theorems 1.1 and 5.1
+PASS [B1] exact adjacent integers, m=2..10000
+PASS [B2] unequal nearby optima, twin exchange and excluded split, m=2..10
+PASS [B3] m=2 L=2 strict tip gap 0.24264068711928477

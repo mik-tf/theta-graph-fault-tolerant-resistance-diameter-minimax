@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Fault-Tolerant Resistance Diameter on Theta Graphs with Two Equal Branches"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2027-01-01
+version: "1.0"
+repository-code: "https://github.com/mik-tf/theta-graph-fault-tolerant-resistance-diameter-minimax"
+license: CC-BY-4.0
+keywords:
+  - effective resistance
+  - network design
+  - theta graphs
+  - single-edge failure
+  - minimax
